@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Trained models (regenerate with src/save_models.py — ~660 MB)
+models/
+*.joblib
+
+# Streamlit
+.streamlit/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

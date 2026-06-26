@@ -1,0 +1,37 @@
+{
+  "unconstrained_tree": {
+    "train_acc": 0.9946,
+    "test_acc": 0.7744,
+    "gap": 0.2202,
+    "depth": 40,
+    "leaves": 36509
+  },
+  "best_limited_depth": {
+    "depth": 5,
+    "test_acc": 0.8522
+  },
+  "cross_validation": {
+    "constrained_tree": {
+      "mean": 0.8515,
+      "std": 0.0009,
+      "folds": [
+        0.8524,
+        0.8499,
+        0.8517,
+        0.8515,
+        0.852
+      ]
+    },
+    "random_forest": {
+      "mean": 0.8441,
+      "std": 0.0005,
+      "folds": [
+        0.8441,
+        0.8434,
+        0.8449,
+        0.844,
+        0.8442
+      ]
+    }
+  }
+}

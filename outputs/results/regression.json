@@ -1,0 +1,14 @@
+{
+  "simple_linear": {
+    "r2": 0.0408,
+    "rmse": 6.652,
+    "mae": 4.747,
+    "predictor": "GenHlth",
+    "method": "ordinary least squares"
+  },
+  "multiple": {
+    "r2": 0.1249,
+    "rmse": 6.354,
+    "mae": 4.5
+  }
+}

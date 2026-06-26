@@ -1,0 +1,173 @@
+{
+  "DecisionTree": {
+    "accuracy": 0.7777,
+    "precision_diabetic": 0.2781,
+    "recall_diabetic": 0.2841,
+    "f1_diabetic": 0.2811,
+    "confusion_matrix": [
+      [
+        33700,
+        5176
+      ],
+      [
+        5025,
+        1994
+      ]
+    ],
+    "auc": 0.5761,
+    "train_accuracy": 0.9946,
+    "test_accuracy": 0.7777,
+    "feature_importances": {
+      "HighBP": 0.1281,
+      "BMI": 0.1218,
+      "Age": 0.1044,
+      "Income": 0.0901,
+      "GenHlth": 0.0863,
+      "TotalUnhealthyDays": 0.0647,
+      "Education": 0.0622,
+      "PhysHlth": 0.0441,
+      "MentHlth": 0.0372,
+      "CardioRiskScore": 0.032,
+      "Fruits": 0.0304,
+      "PhysActivity": 0.027,
+      "Veggies": 0.0264,
+      "Sex": 0.0229,
+      "Smoker": 0.019,
+      "DiffWalk": 0.0189,
+      "HighChol": 0.0174,
+      "BMI_category": 0.0136,
+      "NoDocbcCost": 0.0123,
+      "HeartDiseaseorAttack": 0.0102,
+      "AnyHealthcare": 0.0096,
+      "HvyAlcoholConsump": 0.0089,
+      "Stroke": 0.0072,
+      "CholCheck": 0.0054
+    }
+  },
+  "RandomForest": {
+    "accuracy": 0.8092,
+    "precision_diabetic": 0.3889,
+    "recall_diabetic": 0.4338,
+    "f1_diabetic": 0.4101,
+    "confusion_matrix": [
+      [
+        34091,
+        4785
+      ],
+      [
+        3974,
+        3045
+      ]
+    ],
+    "auc": 0.7806,
+    "train_accuracy": 0.9929,
+    "test_accuracy": 0.8092,
+    "feature_importances": {
+      "Age": 0.1268,
+      "BMI": 0.1206,
+      "Income": 0.0864,
+      "GenHlth": 0.0858,
+      "TotalUnhealthyDays": 0.063,
+      "Education": 0.061,
+      "CardioRiskScore": 0.057,
+      "HighBP": 0.0533,
+      "PhysHlth": 0.0506,
+      "MentHlth": 0.0389,
+      "BMI_category": 0.0347,
+      "Fruits": 0.0298,
+      "Sex": 0.0263,
+      "HighChol": 0.0256,
+      "PhysActivity": 0.0249,
+      "Veggies": 0.0234,
+      "DiffWalk": 0.0212,
+      "Smoker": 0.0157,
+      "HeartDiseaseorAttack": 0.0128,
+      "NoDocbcCost": 0.0122,
+      "HvyAlcoholConsump": 0.0094,
+      "AnyHealthcare": 0.0076,
+      "Stroke": 0.0071,
+      "CholCheck": 0.0059
+    }
+  },
+  "KNN": {
+    "accuracy": 0.8472,
+    "precision_diabetic": 0.5018,
+    "recall_diabetic": 0.1591,
+    "f1_diabetic": 0.2416,
+    "confusion_matrix": [
+      [
+        37767,
+        1109
+      ],
+      [
+        5902,
+        1117
+      ]
+    ],
+    "auc": 0.7683
+  },
+  "NaiveBayes": {
+    "accuracy": 0.7569,
+    "precision_diabetic": 0.3352,
+    "recall_diabetic": 0.5995,
+    "f1_diabetic": 0.43,
+    "confusion_matrix": [
+      [
+        30532,
+        8344
+      ],
+      [
+        2811,
+        4208
+      ]
+    ],
+    "auc": 0.7748
+  },
+  "SVM_linear": {
+    "accuracy": 0.7127,
+    "precision_diabetic": 0.3181,
+    "recall_diabetic": 0.7678,
+    "f1_diabetic": 0.4498,
+    "confusion_matrix": [
+      [
+        27322,
+        11554
+      ],
+      [
+        1630,
+        5389
+      ]
+    ],
+    "auc": 0.8113,
+    "subsample_size": 20000
+  },
+  "SVM_rbf": {
+    "accuracy": 0.7143,
+    "precision_diabetic": 0.3171,
+    "recall_diabetic": 0.7521,
+    "f1_diabetic": 0.4461,
+    "confusion_matrix": [
+      [
+        27505,
+        11371
+      ],
+      [
+        1740,
+        5279
+      ]
+    ],
+    "auc": 0.7935,
+    "subsample_size": 20000
+  },
+  "_accuracy_lies_demo": {
+    "tree_no_weight": {
+      "accuracy": 0.7744,
+      "recall_diabetic": 0.325
+    },
+    "tree_balanced": {
+      "accuracy": 0.7777,
+      "recall_diabetic": 0.2841
+    },
+    "majority_baseline_accuracy": 0.8471
+  }
+}
